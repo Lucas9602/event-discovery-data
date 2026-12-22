@@ -1,136 +1,136 @@
 [
   {
     "sourceId": "de-bw-bahlingen-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 3,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 2,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-boetzingen-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 29,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 57,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-breisach-tourismus",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 3,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-denzlingen-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 212,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 224,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-eichstetten-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 121,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-emmendingen-stadt",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 61,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 75,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-endingen-stadt",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 513,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 511,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-gottenheim-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 80,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 78,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-ihringen-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 0,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-karoevents",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 24,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-kenzingen-stadt",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 10,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-march-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 89,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 87,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-merdingen-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 10,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 15,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-musikverein-ihringen",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 10,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-riegel-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
-    "eventsFoundLastRun": 3,
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
+    "eventsFoundLastRun": 2,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-sasbach-gemeinde",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 0,
     "consecutiveFailures": 0,
     "status": "ok"
   },
   {
     "sourceId": "de-bw-vogtsburg-stadt",
-    "lastRunAt": "2026-12-19T08:52:57.815Z",
-    "lastSuccessAt": "2026-12-19T08:52:57.815Z",
+    "lastRunAt": "2026-12-22T09:49:23.234Z",
+    "lastSuccessAt": "2026-12-22T09:49:23.234Z",
     "eventsFoundLastRun": 0,
     "consecutiveFailures": 0,
     "status": "ok"
